@@ -85,7 +85,8 @@ The project includes:
 
 
 ## 📎 Project File
-- `TC.Analysis.ipynb` → Main analysis notebook
+ <a href="https://github.com/biswalra/CustomerChurn-Analysis/blob/main/TC.Analysis.ipynb">Project</a>
+
 
 
 ## 🙌 Conclusion
